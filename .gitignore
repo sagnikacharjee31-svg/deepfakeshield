@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+node_modules/
+*.db
+*.db-journal
+saved_files/
+.benchmark_cache.json
